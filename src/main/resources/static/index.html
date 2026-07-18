@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+<title>Product Management System</title>
+
+<link rel="stylesheet" href="css/style.css">
+
+</head>
+
+
+<body>
+
+
+<h1>Product Management System</h1>
+
+
+<a href="add-product.html">
+<button class="btn">
+Add Product
+</button>
+</a>
+
+
+<h2>Search Product By ID</h2>
+
+<input type="number" id="searchId">
+
+<button onclick="searchById()">
+Search
+</button>
+
+
+
+<h2>Search Product By Name</h2>
+
+<input type="text" id="searchName">
+
+<button onclick="searchByName()">
+Search
+</button>
+
+
+<button onclick="getAllProducts()">
+Show All Products
+</button>
+
+
+
+<h2>Product List</h2>
+
+
+<table>
+
+
+<thead>
+
+<tr>
+
+<th>ID</th>
+<th>Name</th>
+<th>Category</th>
+<th>Price</th>
+<th>Quantity</th>
+<th>Action</th>
+
+</tr>
+
+</thead>
+
+
+<tbody id="productTable">
+
+
+</tbody>
+
+
+</table>
+
+
+<script src="js/script.js"></script>
+
+
+</body>
+
+</html>

@@ -4,9 +4,10 @@ import org.springframework.boot.SpringApplication;
 import org.springframework.boot.autoconfigure.SpringBootApplication;
 
 @SpringBootApplication
-public class starter {
+public class ProductManagementSystem {
 
     public static void main(String[] args) {
-        SpringApplication.run(starter.class, args);
+        SpringApplication.run(ProductManagementSystem.class, args);
     }
+
 }
